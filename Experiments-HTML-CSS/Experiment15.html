@@ -1,0 +1,121 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>News Portal</title>
+
+    <!-- Viewport -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <style>
+        body {
+            font-family: Arial;
+            margin: 0;
+            background-color: lightgray;
+        }
+
+        header {
+            background-color: darkblue;
+            color: white;
+            text-align: center;
+            padding: 2vh;
+        }
+
+        nav {
+            background-color: black;
+            padding: 15px;
+            text-align: center;
+        }
+
+        nav a {
+            color: white;
+            margin: 15px;
+            text-decoration: none;
+        }
+
+        .container {
+            display: flex;
+            flex-wrap: wrap;
+            padding: 2%;
+            gap: 20px;
+        }
+
+        .news {
+            background-color: white;
+            padding: 20px;
+            width: 40%;
+            border-radius: 10px;
+        }
+
+        h2 {
+            color: darkblue;
+        }
+
+        /* Mobile Screen */
+        @media (max-width: 600px) {
+            .container {
+                flex-direction: column;
+            }
+
+            .news {
+                width: 90%;
+            }
+
+            nav a {
+                margin: 5px;
+            }
+        }
+
+        /* Tablet Screen */
+        @media (min-width: 601px) and (max-width: 900px) {
+            .news {
+                width: 42%;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <header>
+        <h1>My News Portal</h1>
+        <p>Latest News and Updates</p>
+    </header>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Sports</a>
+        <a href="#">Education</a>
+        <a href="#">Technology</a>
+    </nav>
+
+    <div class="container">
+
+        <div class="news">
+            <h2>Education News</h2>
+            <p>New technology is changing the education system.</p>
+        </div>
+
+        <div class="news">
+            <h2>Sports News</h2>
+            <p>India performs well in international sports.</p>
+        </div>
+
+        <div class="news">
+            <h2>Technology News</h2>
+            <p>Artificial Intelligence is growing rapidly.</p>
+        </div>
+
+        <div class="news">
+            <h2>World News</h2>
+            <p>Latest updates from around the world.</p>
+        </div>
+
+    </div>
+
+    <footer style="text-align:center; padding:15px;">
+        Developed by 1st Year B.Tech Student
+    </footer>
+
+</body>
+</html>

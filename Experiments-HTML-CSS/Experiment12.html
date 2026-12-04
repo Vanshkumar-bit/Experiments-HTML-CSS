@@ -1,0 +1,82 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Student Profile</title>
+
+    <style>
+        /* Element Selector */
+        body {
+            background-color: lightyellow;
+            font-family: Arial;
+        }
+
+        /* Class Selector */
+        .info {
+            color: blue;
+            font-size: 18px;
+        }
+
+        /* ID Selector */
+        #name {
+            color: red;
+            text-align: center;
+        }
+
+        /* Attribute Selector */
+        input[type="text"] {
+            border: 2px solid green;
+            padding: 8px;
+        }
+
+        /* Combined Selector */
+        .profile h2 {
+            color: purple;
+        }
+
+        /* Specificity */
+        p {
+            color: black;
+        }
+
+        #special {
+            color: orange;
+            font-weight: bold;
+        }
+
+        /* Inheritance */
+        .profile {
+            font-family: Arial;
+            color: darkgreen;
+        }
+
+        button {
+            background-color: green;
+            color: white;
+            padding: 10px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="profile">
+
+        <h1 id="name">Student Profile</h1>
+
+        <h2>About Me</h2>
+
+        <p class="info">Name: Vansh Kumar</p>
+        <p class="info">Class: 10th</p>
+        <p class="info">School: ABC Public School</p>
+
+        <p id="special">I love learning new things.</p>
+
+        <input type="text" placeholder="Enter your hobby">
+
+        <button>Submit</button>
+
+    </div>
+
+</body>
+</html>
